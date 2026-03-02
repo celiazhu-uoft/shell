@@ -60,5 +60,5 @@ touch ./data/inventory.txt
 ls -p ./data/processed/*/ | grep -v / > ./data/inventory.txt
 
 ###########################################
-
+###########################################
 echo "Project setup is complete!"
